@@ -1,8 +1,10 @@
-# Smart Desktop Optimizer (SDO)
+# Optima (Smart Desktop Optimizer - SDO)
 
 **CSE323 Operating Systems project**
 
 **Student:** Kazi Tahsin Raihan (ID 2222315042)
+
+*Optima (formerly Smart Desktop Optimizer, SDO). The command, the Python package and the file names still use the old short name `sdo`.*
 
 SDO is a user-space policy layer for the Linux desktop that makes
 the app you are using feel faster. It combines two optimizations:
