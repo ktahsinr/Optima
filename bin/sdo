@@ -1,0 +1,5 @@
+#!/bin/sh
+# Launcher: runs the sdo Python package that lives next to this bin/ folder.
+HERE="$(dirname "$(readlink -f "$0")")"
+export PYTHONPATH="$HERE/..${PYTHONPATH:+:$PYTHONPATH}"
+exec /usr/bin/python3 -m sdo "$@"

@@ -1,0 +1,7 @@
+{
+  "uuid": "sdo-focus@cse323.local",
+  "name": "SDO Focus Reporter",
+  "description": "Smart Desktop Optimizer (CSE323): writes the focused window's PID and new-window events to files in /run/user/<uid>/ so the SDO daemon can see them on Wayland.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "version": 1
+}
